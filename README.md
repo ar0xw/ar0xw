@@ -1,16 +1,20 @@
-## Hi there 👋
+<table>
+  <tr>
+    <td width="240" align="center" valign="top">
+      <img src="./ukiyo.png" width="220" alt="ukiyo-e" />
+    </td>
+    <td valign="top">
 
-<!--
-**ar0xw/ar0xw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### ar0xw
 
-Here are some ideas to get you started:
+vibe coder & casual tinkerer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **currently:** studying japanese & building small tools for myself
+- **projects:** [jpl1.my.id](https://jpl1.my.id) and random single-page web apps
+- **setup:** low-spec mini pc (intel n100), opencode, html / vanilla js
+- **interests:** ai-assisted coding, japanese, 5g modems, 3d printing
+- **languages:** id, en, ja (learning)
+
+  </td>
+  </tr>
+</table>
