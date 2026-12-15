@@ -12,7 +12,7 @@ vibe coder & casual tinkerer.
 - **currently:** studying japanese & building small tools for myself
 - **projects:** [jpl1.my.id](https://jpl1.my.id) and random single-page web apps
 - **setup:** low-spec mini pc (intel n100), opencode, html / vanilla js
-- **interests:** ai-assisted coding, japanese, 5g modems, 3d printing
+- **interests:** random enthusiast
 - **languages:** id, en, ja (learning)
 
   </td>
